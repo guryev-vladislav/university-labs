@@ -1,10 +1,10 @@
 # Internet, HTML and CSS
 
-Материалы по предмету «Современные проблемы математики и информатики».
+Materials for the course "Modern Problems of Mathematics and Computer Science".
 
-## Структура
+## Structure
 
-- `html_assignments/` - 10 практических заданий по лекциям об Интернете, HTML и CSS.
-- `website/` - отдельная папка для будущего сайта по предмету.
+- `html_assignments/` - 10 practical assignments based on lectures about the Internet, HTML, and CSS.
+- `website/` - a separate folder for the future course website.
 
-Открывать практические страницы можно с `html_assignments/01-internet-basics.html`.
+All practical pages are listed in the [assignment README](html_assignments/README.md).
