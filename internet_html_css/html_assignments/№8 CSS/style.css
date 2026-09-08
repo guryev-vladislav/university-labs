@@ -15,7 +15,7 @@ body
 h1
 {
     text-align: center;
-    color: #1a3c6e;
+    color: #0f4c5c;
     margin-bottom: 30px;
 }
 
@@ -31,9 +31,9 @@ h1
 #horizontal-menu
 {
     width: 100%;
-    border-top: 2px solid #1a3c6e;
-    border-bottom: 2px solid #1a3c6e;
-    background-color: #1a3c6e;
+    border-top: 2px solid #0f4c5c;
+    border-bottom: 2px solid #0f4c5c;
+    background-color: #0f4c5c;
     padding: 0;
     margin-bottom: 30px;
 }
@@ -50,8 +50,8 @@ h1
     float: left;
     position: relative;
     list-style: none;
-    background-color: #1a3c6e;
-    border-right: 1px solid #0d2b5c;
+    background-color: #0f4c5c;
+    border-right: 1px solid #083b4c;
 }
 
 #horizontal-menu li.first-item
@@ -72,12 +72,12 @@ h1
 
 #horizontal-menu a:hover
 {
-    color: #c8ffc8;
+    color: #ffe8b6;
 }
 
 #horizontal-menu li:hover
 {
-    background-color: #0d2b5c;
+    background-color: #083b4c;
 }
 
 #horizontal-menu ul li ul.second-level
@@ -86,8 +86,8 @@ h1
     left: 0;
     top: 100%;
     width: 250px;
-    background-color: #2E8B57;
-    border-top: 1px solid #1a3c6e;
+    background-color: #f4a261;
+    border-top: 1px solid #0f4c5c;
     display: none;
     z-index: 1000;
     margin: 0;
@@ -97,9 +97,9 @@ h1
 #horizontal-menu ul li ul.second-level li
 {
     width: 100%;
-    border: 1px solid #1a3c6e;
+    border: 1px solid #0f4c5c;
     border-top: 0;
-    background-color: #2E8B57;
+    background-color: #f4a261;
 }
 
 #horizontal-menu ul li ul.second-level li a
@@ -114,7 +114,7 @@ h1
 
 #horizontal-menu ul li ul.second-level li a:hover
 {
-    background-color: #228B22;
+    background-color: #e76f51;
     color: white;
 }
 
@@ -126,9 +126,9 @@ h1
 #vertical-menu
 {
     width: 280px;
-    border-top: 2px solid #1a3c6e;
-    border-bottom: 2px solid #1a3c6e;
-    background-color: #1a3c6e;
+    border-top: 2px solid #0f4c5c;
+    border-bottom: 2px solid #0f4c5c;
+    background-color: #0f4c5c;
     padding: 0;
     float: right;
     margin-left: 30px;
@@ -144,8 +144,8 @@ h1
 {
     position: relative;
     list-style: none;
-    background-color: #1a3c6e;
-    border-bottom: 1px solid #0d2b5c;
+    background-color: #0f4c5c;
+    border-bottom: 1px solid #083b4c;
 }
 
 #vertical-menu li.last-item
@@ -166,20 +166,20 @@ h1
 
 #vertical-menu a:hover
 {
-    color: #c8ffc8;
+    color: #ffe8b6;
 }
 
 #vertical-menu li:hover
 {
-    background-color: #0d2b5c;
+    background-color: #083b4c;
 }
 
 #vertical-menu ul li ul.second-level
 {
     position: static;
     width: 280px;
-    background-color: #2E8B57;
-    border: 1px solid #1a3c6e;
+    background-color: #f4a261;
+    border: 1px solid #0f4c5c;
     border-top: 0;
     border-left: 0;
     display: none;
@@ -196,8 +196,8 @@ h1
 {
     width: 100%;
     border: none;
-    background-color: #2E8B57;
-    border-bottom: 1px solid #1a3c6e;
+    background-color: #f4a261;
+    border-bottom: 1px solid #0f4c5c;
 }
 
 #vertical-menu ul li ul.second-level li a
@@ -212,7 +212,7 @@ h1
 
 #vertical-menu ul li ul.second-level li a:hover
 {
-    background-color: #228B22;
+    background-color: #e76f51;
     color: white;
 }
 
@@ -228,7 +228,7 @@ h1
 
 .content h2
 {
-    color: #1a3c6e;
+    color: #0f4c5c;
     margin-top: 0;
 }
 

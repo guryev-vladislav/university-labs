@@ -1,8 +1,8 @@
 body 
 {
   font-family: Arial;
-  background-color: #1a3c6e;
-  color: #333;
+  background-color: #0f4c5c;
+  color: #243b53;
 }
 
 .container 
@@ -16,7 +16,7 @@ body
 {
   background-color: white;
   padding: 20px 40px;
-  border-bottom: 1px solid #e0e0e0;
+  border-bottom: 1px solid #c9e3e5;
 }
 
 .logo 
@@ -37,7 +37,7 @@ body
   padding: 15px 0;
   font-size: 2em;
   line-height: 1.2;
-  color: #1a3c6e;
+  color: #0f4c5c;
   margin-bottom: 5px;
 }
 
@@ -51,8 +51,8 @@ body
 {
   width: 240px;
   float: left;
-  background-color: #f8f9fa;
-  border-right: 1px solid #e0e0e0;
+  background-color: #eef7f7;
+  border-right: 1px solid #c9e3e5;
   padding: 20px 0;
   min-height: 500px;
 }
@@ -63,7 +63,7 @@ body
   border-radius: 6px;
   margin: 0 15px;
   overflow: hidden;
-  border: 1px solid #ddd;
+  border: 1px solid #c9e3e5;
 }
 
 #menu ul
@@ -77,8 +77,8 @@ body
 {
   position: relative;
   list-style: none;
-  background-color: #1a3c6e;
-  border-bottom: 1px solid #0d2b5c;
+  background-color: #0f4c5c;
+  border-bottom: 1px solid #083b4c;
 }
 
 #menu li.last-item
@@ -99,20 +99,20 @@ body
 
 #menu a:hover
 {
-  color: #c8ffc8;
+  color: #ffe8b6;
 }
 
 #menu li:hover
 {
-  background-color: #0d2b5c;
+  background-color: #083b4c;
 }
 
 #menu ul li ul.second-level
 {
   position: static;
   width: 280px;
-  background-color: #2E8B57;
-  border: 1px solid #1a3c6e;
+  background-color: #f4a261;
+  border: 1px solid #0f4c5c;
   border-top: 0;
   border-left: 0;
   display: none;
@@ -129,8 +129,8 @@ body
 {
   width: 100%;
   border: none;
-  background-color: #2E8B57;
-  border-bottom: 1px solid #1a3c6e;
+  background-color: #f4a261;
+  border-bottom: 1px solid #0f4c5c;
 }
 
 #menu ul li ul.second-level li a
@@ -145,7 +145,7 @@ body
 
 #menu ul li ul.second-level li a:hover
 {
-  background-color: #228B22;
+  background-color: #e76f51;
   color: white;
 }
 
@@ -159,9 +159,9 @@ body
 
 .content h2 
 {
-  color: #1a3c6e;
+  color: #0f4c5c;
   font-size: 1.6em;
   margin: 0 0 20px 0;
   padding-bottom: 10px;
-  border-bottom: 2px solid #e0e0e0;
+  border-bottom: 2px solid #c9e3e5;
 }
