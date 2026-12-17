@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 480">
+  <rect width="1920" height="480" fill="#e8fbf8"/>
+  <path d="M0 390 430 55l360 425H0zm1920-290-460 380h460z" fill="#b9f1e8"/>
+  <circle cx="1480" cy="240" r="175" fill="#6be4d0" opacity=".32"/>
+  <rect x="1325" y="115" width="300" height="210" rx="16" fill="#18354b"/>
+  <rect x="1345" y="135" width="260" height="170" rx="8" fill="#fff"/>
+  <path d="m1400 220 45 45 105-105" fill="none" stroke="#35b69f" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="110" y="155" fill="#177d74" font-family="Arial,sans-serif" font-size="30" font-weight="700" letter-spacing="5">СЕРВИСНЫЙ ЦЕНТР «ПИКСЕЛЬ»</text>
+  <text x="110" y="250" fill="#18354b" font-family="Arial,sans-serif" font-size="58" font-weight="700">Диагностика бесплатно</text>
+  <text x="110" y="325" fill="#18354b" font-family="Arial,sans-serif" font-size="44">при заказе ремонта</text>
+  <text x="110" y="390" fill="#4b6675" font-family="Arial,sans-serif" font-size="25">Профессиональная помощь компьютерам и ноутбукам</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480">
+  <rect width="640" height="480" rx="24" fill="#e8fbf8"/>
+  <circle cx="500" cy="105" r="62" fill="#6be4d0" opacity=".5"/>
+  <rect x="114" y="92" width="390" height="235" rx="18" fill="#18354b"/>
+  <rect x="134" y="112" width="350" height="195" rx="8" fill="#fff"/>
+  <path d="M250 390h118l40 28H210z" fill="#405b6b"/>
+  <path d="M265 207h46v-46h46v46h46v46h-46v46h-46v-46h-46z" fill="#6be4d0"/>
+  <circle cx="480" cy="348" r="54" fill="#35b69f"/>
+  <path d="m456 348 16 16 34-36" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="320" y="455" fill="#18354b" font-family="Arial,sans-serif" font-size="24" font-weight="700" text-anchor="middle">МАСТЕРСКАЯ «ПИКСЕЛЬ»</text>
+</svg>
