@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 480">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#132c46"/>
+      <stop offset="1" stop-color="#176f76"/>
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="480" fill="url(#bg)"/>
+  <circle cx="1590" cy="225" r="260" fill="#6be4d0" opacity=".12"/>
+  <circle cx="1680" cy="80" r="95" fill="#6be4d0" opacity=".18"/>
+  <rect x="1260" y="80" width="440" height="280" rx="20" fill="#0c1e31" stroke="#6be4d0" stroke-width="12"/>
+  <rect x="1290" y="110" width="380" height="220" rx="8" fill="#d9f7f2"/>
+  <path d="M1420 360h120l35 42h-190z" fill="#6be4d0"/>
+  <path d="M1370 228h70v-54h70v54h70v56h-70v54h-70v-54h-70z" fill="#37bda9"/>
+  <text x="120" y="172" fill="#6be4d0" font-family="Arial,sans-serif" font-size="32" font-weight="700" letter-spacing="8">КОМПЬЮТЕРНАЯ МАСТЕРСКАЯ</text>
+  <text x="120" y="270" fill="#fff" font-family="Arial,sans-serif" font-size="72" font-weight="700">ПИКСЕЛЬ</text>
+  <text x="120" y="340" fill="#e1f7f4" font-family="Arial,sans-serif" font-size="34">Ремонт, настройка и забота о вашей технике</text>
+</svg>
